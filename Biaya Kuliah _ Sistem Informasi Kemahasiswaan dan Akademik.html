@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)https://sika.unindra.ac.id/biaya-kuliah -->
+<html lang="id" translate="no" class="light-mode is-generic-layout"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta data-n-head="1" data-hid="description" name="description" content="Siakad"><meta data-n-head="1" data-hid="og:title" name="og:title" content="Portal Mahasiswa"><meta data-n-head="1" data-hid="og:description" name="og:description" content=""><meta data-n-head="1" data-hid="og:image" name="og:image" content="/civitas-logo-128.png"><meta data-n-head="1" data-hid="twitter:title" name="twitter:title" content="Portal Mahasiswa"><meta data-n-head="1" data-hid="twitter:description" name="twitter:description" content=""><meta data-n-head="1" data-hid="twitter:card" name="twitter:card" content="summary_large_image"><meta data-n-head="1" data-hid="twitter:image" name="twitter:image" content="/civitas-logo-128.png"><meta data-n-head="1" data-hid="mobile-web-app-capable" name="mobile-web-app-capable" content="yes"><meta data-n-head="1" data-hid="apple-mobile-web-app-title" name="apple-mobile-web-app-title" content="Siakad 4"><meta data-n-head="1" data-hid="author" name="author" content="Suteki"><meta data-n-head="1" data-hid="theme-color" name="theme-color" content="#2c5fb8"><meta data-n-head="1" data-hid="og:type" name="og:type" property="og:type" content="website"><meta data-n-head="1" data-hid="og:site_name" name="og:site_name" property="og:site_name" content="Siakad 4"><title>Biaya Kuliah | Sistem Informasi Kemahasiswaan dan Akademik</title><link data-n-head="1" rel="icon" type="image/x-icon" href="https://sika.unindra.ac.id/favicon.ico"><link data-n-head="1" data-hid="shortcut-icon" rel="shortcut icon" href="https://sika.unindra.ac.id/_nuxt/icons/icon_64x64.2194f8.png"><link data-n-head="1" data-hid="apple-touch-icon" rel="apple-touch-icon" href="https://sika.unindra.ac.id/_nuxt/icons/icon_512x512.2194f8.png" sizes="512x512"><link data-n-head="1" rel="manifest" href="https://sika.unindra.ac.id/_nuxt/manifest.2b37756d.json" data-hid="manifest"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4fde2d1.js.download" as="script"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/beb1ab5.js.download" as="script"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4165f87.css" as="style"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c65b25c.js.download" as="script"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/e68ec6d.css" as="style"><link rel="preload" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4b81edf.js.download" as="script">
+  <link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4165f87.css" rel="stylesheet"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/e68ec6d.css" rel="stylesheet"><style type="text/css">@charset "UTF-8";
+div[id^="font-picker"] {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); }
+  div[id^="font-picker"] * {
+    box-sizing: border-box; }
+  div[id^="font-picker"] p {
+    margin: 0;
+    padding: 0; }
+  div[id^="font-picker"] button {
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    font-size: inherit;
+    outline: none; }
+  div[id^="font-picker"] .dropdown-button {
+    height: 35px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    background: #CBCBCB; }
+    div[id^="font-picker"] .dropdown-button:hover, div[id^="font-picker"] .dropdown-button.expanded, div[id^="font-picker"] .dropdown-button:focus {
+      background: #bebebe; }
+    div[id^="font-picker"] .dropdown-button .dropdown-font-name {
+      overflow: hidden;
+      white-space: nowrap; }
+  div[id^="font-picker"] .dropdown-icon {
+    margin-left: 10px; }
+
+@-webkit-keyframes spinner {
+  to {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg); } }
+
+@keyframes spinner {
+  to {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg); } }
+    div[id^="font-picker"] .dropdown-icon.loading:before {
+      content: '';
+      display: block;
+      height: 10px;
+      width: 10px;
+      border-radius: 50%;
+      border: 2px solid #b2b2b2;
+      border-top-color: black;
+      -webkit-animation: spinner 0.6s linear infinite;
+              animation: spinner 0.6s linear infinite; }
+    div[id^="font-picker"] .dropdown-icon.finished:before {
+      content: '';
+      display: block;
+      height: 0;
+      width: 0;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-top: 6px solid black;
+      transition: -webkit-transform 0.3s;
+      transition: transform 0.3s;
+      transition: transform 0.3s, -webkit-transform 0.3s;
+      margin: 0 2px; }
+    div[id^="font-picker"] .dropdown-icon.error:before {
+      content: '⚠'; }
+  div[id^="font-picker"] .dropdown-button.expanded .dropdown-icon.finished:before {
+    -webkit-transform: rotate(-180deg);
+            transform: rotate(-180deg); }
+  div[id^="font-picker"] ul {
+    position: absolute;
+    z-index: 1;
+    max-height: 0;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0;
+    padding: 0;
+    background: #EAEAEA;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    transition: 0.3s; }
+    div[id^="font-picker"] ul.expanded {
+      max-height: 200px; }
+    div[id^="font-picker"] ul li {
+      height: 35px;
+      list-style: none; }
+      div[id^="font-picker"] ul li button {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 0 10px;
+        white-space: nowrap; }
+        div[id^="font-picker"] ul li button:hover, div[id^="font-picker"] ul li button:focus {
+          background: #dddddd; }
+        div[id^="font-picker"] ul li button.active-font {
+          background: #d1d1d1; }
+</style><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/9ab0de3.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/6402589.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/e591949.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f5f17e2.js.download"></script><script async="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/js"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/bc77785.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/d646fcb.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2b25465.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/9da16b9.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/51e9bbd.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/d7e1360.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/9ffbbcc.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/154511a.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/ceb6deb.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2ebecc9.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4856227.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/5315f5a.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/b0af85b.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f960b87.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2e34767.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/3f79324.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/24d800a.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/bcee503.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c948bb3.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4da565a.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/92680bf.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/510a10d.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/05e6fc9.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f52de42.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/7e05eff.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/42b23f6.js.download"></script><meta data-n-head="1" name="viewport" content="width=device-width, initial-scale=1"><meta data-n-head="1"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/8cacd3c.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2bc31d4.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/12e51dd.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4213cde.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/b1d3430.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f456767.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/498128e.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f8d7c73.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f0b7a32.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/7f18082.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f4bd978.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/3a1c437.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c686dbd.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/ef625b9.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/9619f63.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/307c47b.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/6c542e8.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/d2f89d0.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f036bac.js.download"></script><style type="text/css">/* Chart.js */
+/*
+ * DOM element rendering detection
+ * https://davidwalsh.name/detect-node-insertion
+ */
+@keyframes chartjs-render-animation {
+	from { opacity: 0.99; }
+	to { opacity: 1; }
+}
+
+.chartjs-render-monitor {
+	animation: chartjs-render-animation 0.001s;
+}
+
+/*
+ * DOM element resizing detection
+ * https://github.com/marcj/css-element-queries
+ */
+.chartjs-size-monitor,
+.chartjs-size-monitor-expand,
+.chartjs-size-monitor-shrink {
+	position: absolute;
+	direction: ltr;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	overflow: hidden;
+	pointer-events: none;
+	visibility: hidden;
+	z-index: -1;
+}
+
+.chartjs-size-monitor-expand > div {
+	position: absolute;
+	width: 1000000px;
+	height: 1000000px;
+	left: 0;
+	top: 0;
+}
+
+.chartjs-size-monitor-shrink > div {
+	position: absolute;
+	width: 200%;
+	height: 200%;
+	left: 0;
+	top: 0;
+}
+</style><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/86deead.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2b327c7.js.download"></script><link data-n-head="1" rel="stylesheet" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/materialdesignicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/e377228.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/78b4ccd.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/520d6a4.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f67363a.js.download"></script><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f238060.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/3d4b3d4.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/bafc205.js.download"></script><link rel="preload" as="style" href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/b4c98eb.css"><script charset="utf-8" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c19696e.js.download"></script></head>
+  <body class="has-navbar-fixed-top has-side-menu-left has-side-menu-mobile-transition has-side-menu-expanded">
+    <div id="__nuxt"><!----><div id="__layout"><div data-v-adb1ff92="" id="wrapper"><div data-v-5a5720f7="" data-v-adb1ff92="" id="top-navbar"><nav data-v-5a5720f7="" role="navigation" aria-label="main navigation" class="navbar is-fixed-top menu-expanded"><div class="navbar-brand"></div><div class="navbar-menu"><div class="navbar-start"><div data-v-5a5720f7="" style="display: flex;"><div data-v-5a5720f7="" class="burger-icon" style="background-image: url(&quot;/_nuxt/img/burger-white.190aed8.png&quot;);"></div></div> <div data-v-21fa2f7b="" data-v-5a5720f7="" id="logo-siakad-container" class="navbar-item"><img data-v-21fa2f7b="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/logo-siakad.9e959b6.png" alt="" class="logo-siakad"> <p data-v-21fa2f7b="" class="system-name"></p></div> <div data-v-273dd777="" data-v-5a5720f7="" id="brand" class="header-content"><div data-v-273dd777="" class="media-left user-profile-photo-mobile"><figure data-v-6f91ab9b="" data-v-273dd777="" class="user-profile-photo"><img data-v-6f91ab9b="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/202543500769.9f92afb3839697af1f06d2893bea73a9.png" alt="Avatar" class="avatar-img"></figure></div> <div data-v-273dd777="" class="media-content"><div data-v-273dd777="" class="nama has-text-weight-bold">
+      MUHAMAD FARDAN
+    </div> <div data-v-273dd777="" class="nim">202543500769</div></div></div></div><div class="navbar-end"><div data-v-4dcd6bc4="" data-v-5a5720f7="" class="navbar-item has-dropdown"><a role="menuitem" aria-haspopup="true" href="https://sika.unindra.ac.id/biaya-kuliah#" class="navbar-link is-arrowless"><span data-v-4dcd6bc4="" data-label="Berita" class="is-dark is-bottom is-medium b-tooltip" style="transition-delay: 0ms;"><div data-v-4dcd6bc4="" class="badge-icon-container has-background-light"><span data-v-4dcd6bc4="" class="icon-bell badge-icon has-text-primary"></span> <span data-v-4dcd6bc4="" class="fade"><i data-v-4dcd6bc4="" class="icon notifications-count">
+            1
+          </i></span></div></span></a> <div class="navbar-dropdown"> <div data-v-4dcd6bc4="" class="card"><div data-v-4dcd6bc4="" class="card-header"><p data-v-4dcd6bc4="" class="card-header-title">
+          Pemberitahuan
+        </p> <div data-v-4dcd6bc4="" aria-label="more options" class="card-header-icon has-text-primary has-text-weight-semibold"><span data-v-4dcd6bc4="">
+              Tandai Semua Dibaca
+            </span></div></div> <div data-v-4dcd6bc4="" class="card-content"><!----></div> <!----></div></div></div> <div data-v-72a3005e="" data-v-5a5720f7="" class="navbar-item has-dropdown panduan-dropdown"><a role="menuitem" aria-haspopup="true" href="https://sika.unindra.ac.id/biaya-kuliah#" class="navbar-link is-arrowless"><span data-v-72a3005e="" data-label="Panduan" class="badge-icon-container has-background-light is-dark is-bottom is-medium b-tooltip" style="transition-delay: 0ms;"><span data-v-72a3005e="" class="icon-info has-text-primary badge-icon"></span></span></a> <div class="navbar-dropdown"> <!----></div></div> <div data-v-0e6bf76e="" data-v-5a5720f7="" class="navbar-item has-dropdown avatar"><a role="menuitem" aria-haspopup="true" href="https://sika.unindra.ac.id/biaya-kuliah#" class="navbar-link"><div data-v-0e6bf76e="" class="media user-data-top"><div data-v-0e6bf76e="" class="media-left"><figure data-v-6f91ab9b="" data-v-0e6bf76e="" class="user-profile-photo"><img data-v-6f91ab9b="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/202543500769.9f92afb3839697af1f06d2893bea73a9.png" alt="Avatar" class="avatar-img"></figure></div> <div data-v-0e6bf76e="" class="media-content"><div data-v-0e6bf76e="" class="nama">
+            MUHAMAD FARDAN
+          </div> <div data-v-0e6bf76e="" class="nim">202543500769</div></div></div></a> <div class="navbar-dropdown" style="display: none;"> <div data-v-0e6bf76e="" class="avatar-card"><div data-v-0e6bf76e="" class="media user-data"><div data-v-0e6bf76e="" class="data-profile"><p data-v-0e6bf76e="" class="has-text-weight-bold is-size-5">Data Profil</p></div> <div data-v-0e6bf76e="" class="media-left"><figure data-v-6f91ab9b="" data-v-0e6bf76e="" class="user-profile-photo"><img data-v-6f91ab9b="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/202543500769.9f92afb3839697af1f06d2893bea73a9.png" alt="Avatar" class="avatar-img"></figure></div> <div data-v-0e6bf76e="" class="media-content"><div data-v-0e6bf76e="" class="avatar-dropdown-item__nama">
+            MUHAMAD FARDAN
+          </div> <div data-v-0e6bf76e="" class="nim">202543500769</div></div> <div data-v-d69a7202="" data-v-0e6bf76e="" class="lang-selector m-auto"><div data-v-d69a7202="" class="dropdown dropdown-menu-animation is-bottom-left is-mobile-modal"><div role="button" aria-haspopup="true" class="dropdown-trigger"><div data-v-d69a7202="" class="is-flex"><img data-v-d69a7202="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAELAgMAAACKcDjfAAAADFBMVEX////niJPOESbLAhi3vq7AAAAAXklEQVR42u3NMREAIAwEsDdZk5iEvTP3U2IgOQWRSCQSiUQikUgkEolEIpFIJBKJRCKRSCQSiUQikUgkEolEIpFIJBKJRCKRSCTfkluQKQgAAAAAAAAAAAAAAADA9gCXr8RvB5L59wAAAABJRU5ErkJggg==" alt="" class="is-clickable lang-selector__lang-flag my-auto"> <span data-v-d69a7202="" class="icon"><i class="mdi mdi-menu-down mdi-24px"></i></span></div></div> <div aria-hidden="true" class="background" style="display: none;"></div> <div aria-hidden="true" class="dropdown-menu" style="display: none;"><div class="dropdown-content"> <a data-v-d69a7202="" tabindex="0" class="dropdown-item"><div data-v-d69a7202="" class="is-flex"><img data-v-d69a7202="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/en-flag.07e0154.png" alt="" class="lang-selector__lang-flag mr-1"> <p data-v-d69a7202="" class="my-auto">English</p></div></a></div></div></div></div> <!----></div> <div data-v-0e6bf76e="" class="is-divider"></div> <div data-v-0e6bf76e=""><div data-v-0e6bf76e="" class="columns"><div data-v-0e6bf76e="" class="column is-half"><div data-v-0e6bf76e="" class="has-text-weight-semibold mb-2">
+              Program Studi
+            </div> <div data-v-0e6bf76e="">
+              S1
+              Teknik Informatika
+            </div></div> <div data-v-0e6bf76e="" class="column is-half"><div data-v-0e6bf76e="" class="has-text-weight-semibold mb-2">
+              Angkatan
+            </div> <div data-v-0e6bf76e="">2025</div></div></div> <div data-v-0e6bf76e="" class="columns"><div data-v-0e6bf76e="" class="column is-half"><div data-v-0e6bf76e="" class="has-text-weight-semibold mb-2">
+              Jenis Kelas
+            </div> <div data-v-0e6bf76e="">
+              Reguler
+            </div></div> <div data-v-0e6bf76e="" class="column is-half"><div data-v-0e6bf76e="" class="has-text-weight-semibold mb-2">Status</div> <div data-v-0e6bf76e=""><span data-v-0e6bf76e="" class="tag tag-aktif"><span class="">
+                Aktif
+              </span> <!----></span></div></div></div> <div data-v-0e6bf76e="" class="columns"><div data-v-0e6bf76e="" class="column is-half"><div data-v-0e6bf76e="" class="has-text-weight-semibold mb-2">
+              Periode
+            </div> <div data-v-0e6bf76e="">2026/2027 Ganjil</div></div></div></div> <ul data-v-0e6bf76e="" class="menu mt-5 mb-2"><!----> <!----> <!----> <li data-v-0e6bf76e="" class="menu-item"><a data-v-0e6bf76e=""><span data-v-0e6bf76e="" class="icon is-small"><i class="icomoon icon-pencil-underline"></i></span> <span data-v-0e6bf76e="">Ubah Kata Sandi</span></a></li> <li data-v-0e6bf76e="" class="menu-item"><a data-v-0e6bf76e="" class="has-text-danger"><span data-v-0e6bf76e="" class="icon is-small"><i class="icomoon icon-logout"></i></span> <span data-v-0e6bf76e="">Keluar</span></a></li> <!----></ul></div></div></div> <!----></div></div></nav></div> <div data-v-5446d851="" data-v-adb1ff92="" class="v-sidebar-menu side-menu vsm_expanded side-menu--top-navbar-shown" id="side-menu"><div data-v-5446d851="" class="header-content-container"><div data-v-5446d851="" class="header-content"><img data-v-5446d851="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Logo.0VDWN8YKQm.png" alt="" class="university-logo"> <p data-v-5446d851="" class="has-text-weight-bold">
+        Universitas Indraprasta PGRI
+      </p></div></div> <div data-v-5446d851="" class="vsm--scroll-wrapper"><div data-v-5446d851="" class="vsm--list"><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/dashboard" class="is-flex vsm--link" id="link__24" data-testid="sidemenu-dashboard" style="justify-content: left;"><img data-v-36dce3ea="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Activity.ed3bfa4.png" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Dashboard
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/biodata" class="is-flex vsm--link" id="link__26" data-testid="sidemenu-biodata" style="justify-content: left;"><img data-v-36dce3ea="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Work.fbf6a3d.png" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Biodata
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/biaya-kuliah" aria-current="page" class="nuxt-link-exact-active nuxt-link-active is-flex vsm--link" id="link__28" data-testid="sidemenu-krs" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAACfUExURUdwTDC6/wpa0BBQzwhYzwta0DO6/wtZ0AxYzwhYzwlZzwVVzwpazwta0Atazwta0ApZzwxazwtazwla0QtVzwtZ0AtZzwpa0QtYzxBgzwtb0ApZ0DC7/w1ZzzK8/zC//wlc0QpYzwtZ0QtZzzK5/zO8/wta0DC//wtZ0TG7/wtb0TK8/zK6/wxazwtazwpa0jK6/zC8/zC8/wta0DK7/4YEt94AAAAzdFJOUwBg3xAg75+/QEBwMIDPMN+ggGBvMN+gf2AQ769AUN8Qb7BfkIBvnyCPv1+Qn5CQT2BQX6EUD7UAAAHtSURBVFjD7Zhpb4MwDIa7QBbujtFzPddj903//29bRUIbIIY4VJWm7v0YKQ/OaxNsOp1Lku27Qr5lDHHX7C6VxF5MKNawAOHq2vhoSKoSdZCcYQqI9k7D2Z8O43kiRUCYUH7WB0TKc5tZIps7onzV0wYN+IZ+2dgR0iZbcKqpfhekJ98+yGoMSFEy41BlP2GBqwRxK2JlsBTK5bD6XBcMaK8ZXBaVHHxk6/fAuWcURE1KdrFsdQWmYgCSQkthkV+T1TUjR8kRFmuVryGuiShhOcmrVFEXef2J94dKh+vx42KvHeFcUM4+Q19gvFZpe5DDQ3Jag0TZBO1BXqmQjUG9kknGIFGAVnsQKb7s5iBWTJs5aJLt/GwPusl23v6D/hToZHV0NtBiew1r+6gPmu/qNF/ogr529drogjYNoDdd0HcD6Efbo9dazjMi/dMrWNOz1VHYHmTUREiX/6EfGmPbGuhz1NxoaX4gxVE9NMgrZykwTFu5iaj2J6h5wal0o9iQeMvWl5eC1MClRLFpLDreFWZyVQ5CQYqNKZ8UY2VjuR8K9IZqN++z+/AQxJZNlekvD+06rT43ooV5DJY81NNI8ZyIpFgpOcehQFsh6GeMQdG4ruhHRBvT9FfBCRhtgrBY87W0IgeWbf5T6dL1C7V3+FEP+QVRAAAAAElFTkSuQmCC" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      KRS
+    </div> <span data-v-36dce3ea="" class="icon is-pulled-right dropdown-icon"><i class="mdi mdi-menu-down mdi-24px"></i></span></a> <div data-v-36dce3ea="" class="vsm--dropdown"><div data-v-36dce3ea="" class="vsm--list"><!----><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/krs" class="is-flex vsm--link" id="link__32" data-testid="sidemenu-krs-krs" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      KRS
+    </div> <!----></a> <!----></div><!----></div></div></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/biaya-kuliah" class="nuxt-link-exact-active nuxt-link-active is-flex vsm--link vsm--link_active vsm--link_exact-active" id="link__35" data-testid="sidemenu-biaya-kuliah" aria-current="page" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAACBUExURUdwTP///////////////////////////////////////////////////////////////////////////////zK7/5jd/8zu//L7/7/q/6Xh/2XM/z+//+b3/5nd/7/p/0zD/9ny/7Ll/+b2/+X2/+X3/3LQ/1jI/1jH/4vY/4vZ/3hLptMAAAAUdFJOUwDPUBBA77/fkCCAYK+fX6CPcH9v8y4qPAAAAWtJREFUWMPt1+lygjAQAGABc3DV2i63WrXa6/0fsMgoR0MCzaYt02F/JjPfEJLNZheLOeaYaCy5RUAWabLtDhDKl/0MBUXkmyiKhVF2JzBOoGLgHF0iESdCt+u4TOlAXkFxzwxzv+NALIWAOS1oBfoQ0MbxAQOBXUMMB1n1xgMOgtt54liIXyGKhW5rI8PQUQmRKzTsQLq5QM+y6fEQHF6jtwwMQOr4EyiJMyPQR/mvCwNQUm3/Ex5SH0jjEDGVImssVF9IPrW0IRJ63Vs70IO4WNeYDsR6CiTXgbweyNOBelamtzQqOvd6P/uhW7AfOdHdfsab7bdNlSPLVIr8ZvYfTUHmytGpiIrkn5ajyUFp/PK+HYJGXP6wL3d/nw48a0akSFYdyFwyS00//Yw9RrHP46YC2Dio1SJRDBS2myxMU+P+RJtVSiu9h1bgCPXIV37UrnR24kmUdLWcyrPllB2+5IUlaY7nmGMC8Qnt0QXiVn9T3gAAAABJRU5ErkJggg==" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Biaya Kuliah
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/bahan-dan-tugas" class="is-flex vsm--link" id="link__37" data-testid="sidemenu-bahan-dan-tugas" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAACZUExURUdwTDC3/zK8/xBQzwtazwhYzwpa0AtZ0AxYzwta0Ata0Ata0Axazwpa0Qtb0AhYzwtZzwta0Atb0QtYzzG7/wpZ0Atb0TC//xBgzwlc0Qla0QVVzwtZ0Atb0Apazwpa0DC7/zG7/w1Zzw1WzwtazzK7/zG5/wpYzzO6/zK6/wxZzwtZzzK7/zCv/wtZzzO8/zC8/wta0DK7/15M5yMAAAAxdFJOUwAg3xBgIN+/QJ/P74B/70Cg319gv6+PEBBvbzDfz4CvQO9QUDDPsLCvkJCQcBBwX18xcUuIAAABi0lEQVRYw+2Y53LCMBCEcYwKsmxBgmmhpfdi3v/hghsWWKcSZyaZifbvnT5LqzKz7vX+oZBSTggxT3GSAUpYOrfChTHIaMTOjRwbTK6RHoVIZq1Yx8GZgwYwiMl9WCmrOcV1B1nQENwM+nKgUWBhNYaaduSiQhF1uV9Wuc1hZboprUwWyqSoaF6rarPyI5d2p38Nr00UpaXtTSy6I1Xpuig92F7Icm0I9HpgC1qBRjiCCLhtHvRboOnTmVp3H26gxx2orQtoCnN29y6gQAMaOy1tDIM+nUABRLp6dd3+t0Apf7I9yIM8yIP+NgiFPwIS+yEEdQahTRU8UCeQHN7iDqBFAkc0B5Boha6R+AZIKDNgY5UlKJw0gyM+lFAT5AA6Csib/Ug0bFllA+pL5tThjeITlBkkm7O8aae9XCkyggiRzTm6GzMuu84MIEnPrSsmWwVHSHrcQpAug9ZSZmj5/DFqCsaaR6eZUvSue4n4ARUBf1u40mPF+iqrolu4g2HMLX7q5I3M9D2vU30BQQXsfcQpe5sAAAAASUVORK5CYII=" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Bahan &amp; Tugas
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/jadwal-dan-presensi" class="is-flex vsm--link" id="link__39" data-testid="sidemenu-jadwal-dan-presensi" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAABGCAMAAACjbtfaAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAADYUExURUdwTAta0AhYzwta0BBQzwpa0DC//wtZ0AxYzwta0DK6/wtazzC7/wtb0TC3/zK6/w1ZzzG6/wtb0Atb0Qta0AtZ0AxazwpazxBgzzC//zK8/zC6/zG7/wtZ0TK7/wxZzzC5/zS7/zK7/zG8/zO7/zG7/zG6/wVVzzG5/wtZzwtZzwxazwtazzO5/wtYzzK8/wpZzwhYzwpa0TG5/zK6/zK7/zC6/zC8/wpZ0AtazzK7/wtVzzK8/zK8/zK5/zK9/wpa0jCv/zO8/zC8/zO8/zC//wta0DK7/wzRZ1UAAABGdFJOUwCfIM8Q3xC/QO9gYECPIJBQ3+9f39+QgBAg3zDPX4CQUEDv37+/oDCgoJCAkFBg71BAf7Cff2BQrzDPMK+fgH9PEG9vUDAyRiXHAAACNklEQVRYw+2XZ3PiMBCGbSNQjCmGhFBCSCEkgfRerqTcnfX//9FZ0lqWKEbrZCaZTN4vzAo9krV67dl1nPfWZbNZxYybqkax2vbjU/L5NN9+fEqRkP14KhK4hWKUqSJ1V725cEAjSxVWZ+CLYoTQmrkAqUZIuUSjCxFaa2kKctBxBojuCHGtk9DLvriHcKKS5ELKIWyt2N37abKAmO9ANCbWtlmH42ubjzGuA55fn3RLi2Dwjnxi6jiQq03cK7OSrBbKzdW0Ng+3ZvGpcR/wY/0SxLl8/2jeO2GOHwMuj/6M/SYFgMskHGBxD3CZA4LFOwaO/6J+IpyiZeA59Y3H3x20vo7r3g8vOYsCI5qP/9tjvRs1/SdjvxTzesZ6G0vwHotVgWCfByMIyjzYLWXiO3wOu4ZoV0QQHIqgnIlXxJyrxXgl++EbfE5ywgEP6vrKjSVnr+0PR9sqGvSHAxXc9Yej2td23YfiO+UTzeTlk67+V3cZ/hRfbj9xZveMaTbfi/+6yca7wlq/NYA96p5ntUz8r2FahvX8BtN92td9OrDxPH9HG8kT3nEgsXCpoS2scFnjpPXtbf3PS/oG1OuVNLi93p4pD3IWJz8Avxe/ARYPFxVmdhobZaGPrY2KgHdk7to4OlAXRnNsT1RJnFS3FIO7Wh0N/du9Z7030C29uJ5uzhZKtXybRm8QL+CeZ/uHeOeTZjJbVec0VyOWGpi+oY3jOsLSW+ZFh6gWWLZ8hk6tT0BV3/Qf0uzKqGCwqNUAAAAASUVORK5CYII=" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Jadwal &amp; Presensi
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/pa-online" class="is-flex vsm--link" id="link__41" data-testid="sidemenu-pa-online" style="justify-content: left;"><img data-v-36dce3ea="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Video.d16f2be.png" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      PA Online
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/kuesioner" class="is-flex vsm--link" id="link__43" data-testid="sidemenu-kuesioner" style="justify-content: left;"><img data-v-36dce3ea="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Edit-square.494979e.png" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Kuesioner
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/nilai" class="is-flex vsm--link" id="link__45" data-testid="sidemenu-nilai" style="justify-content: left;"><img data-v-36dce3ea="" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/Star.51d5e61.png" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Nilai
+    </div> <!----></a> <!----></div><!----><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/biaya-kuliah" aria-current="page" class="nuxt-link-exact-active nuxt-link-active is-flex vsm--link" id="link__48" data-testid="sidemenu-pengajuan" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAADAUExURUdwTApa0DS7/wta0Ata0DG7/wta0AhYzzK5/xBQzwtZ0Ata0AtZzzC//wxYzwtb0Apa0DG6/xBgzwhYzwpa0TC3/wla0TK6/wxZzwtZzwpZ0ApazwxazzC7/wtb0TW6/zK7/zG7/wtZ0DK8/wtb0AtazwtVzzC5/zK7/zG7/w1ZzzK8/wtazzO7/wpYzwtZ0TK6/zO6/wtazzK7/zK7/zK4/zK6/zO8/zO8/zC8/wlZzzO8/wVVzwxazwta0DK7/73GU/EAAAA+dFJOUwDfQM+fv98ggBC/76AQQO+v3xBAfyBvr5CQr4CAQI8wz8/fn89gMFDv71DfML+wX5CfkI9wcGBvUFBwXzCQC0YjLwAAAbhJREFUWMPt2NlywiAUBmBSo0gWa+JarUtrtfu+b/D+b6UJiVOV5Yh0vMl/lRnwEwImBxEqss+QqescUmE8DGfwkQRJUwFLbRUDl4hHdQFJxKHUilSi1IrUzHr67pWgL1zC6jWGjyngvbqS5pXZEf2A6ggA0ZJCmvIuWA0d66Ve2sFFagjppbO0vSaF/GzAWok3y0fMv6iP0G8m9dRDl+aJd5gtl1d2G3RQLf/4j0bSQUjwg3aNIOxvSn0TaDm5P/GNIFTbfMyYQQgHlqDkke75ViBAf1lD+P74HdqAxoyxk3B36IMled0dqqZQtYDEDaODRSYpNEkuR2ZQeMvWs7ILwNAz28yDCTQWQNcmUEcAlU2ggQA6N1q1Vqe8SJQKUXLZGRQ7+3+hF1tQeJFALQuP2s+IXb7ZeGYvNpSdt4i119G+IQJ1YinkaIrRtTR4RSotj/tQiNcld4KWL145AeeG+QTu5UeI4TYDEp8TsmKzCXGaqrI2LxGH2oMdqVPlwSVvrrgNxZ0ijeU5XHYiix26VU51SwF1MLIilZS3Mg6gTle34WYehPFuIJu2XVf9AeA7bpugIvvMHNu2S26+dwHCAAAAAElFTkSuQmCC" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Pengajuan
+    </div> <span data-v-36dce3ea="" class="icon is-pulled-right dropdown-icon"><i class="mdi mdi-menu-down mdi-24px"></i></span></a> <div data-v-36dce3ea="" class="vsm--dropdown"><div data-v-36dce3ea="" class="vsm--list"><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/surat" class="is-flex vsm--link" id="link__148" data-testid="sidemenu-pengajuan-surat" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Surat
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/cuti" class="is-flex vsm--link" id="link__150" data-testid="sidemenu-pengajuan-cuti" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Cuti
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/lock-jurnal" class="is-flex vsm--link" id="link__152" data-testid="sidemenu-pengajuan-lock-jurnal" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Lock Jurnal
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/proposal" class="is-flex vsm--link" id="link__154" data-testid="sidemenu-pengajuan-proposal" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Proposal
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/kompre" class="is-flex vsm--link" id="link__156" data-testid="sidemenu-pengajuan-kompre" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Kompre
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/wisuda" class="is-flex vsm--link" id="link__158" data-testid="sidemenu-pengajuan-wisuda" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Wisuda
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/tugas-akhir" class="is-flex vsm--link" id="link__160" data-testid="sidemenu-pengajuan-tugas-akhir" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Tugas Akhir
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/kerja-praktik" class="is-flex vsm--link" id="link__162" data-testid="sidemenu-pengajuan-kerja-praktik" style="justify-content: left; padding-left: 32px !important;"><!----> <div data-v-36dce3ea="" class="vsm--title">
+      Kerja Praktik (KP)
+    </div> <!----></a> <!----></div></div></div></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/skpi" class="is-flex vsm--link" id="link__49" data-testid="sidemenu-skpi" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAADJUExURUdwTAxYzzK8/zC3/wpZzwta0AhYzwtZ0AtazwhYzwta0Di3/wpa0DG8/wpa0RBQzwtZzwta0Axazwta0BBgzwtZzzG7/wpazwtVzzC7/w1Zzwtb0AtZ0QpZ0AlZzwtazzC//zC//wVVzwtZ0AtZzzO8/zO8/wtZ0TS7/wtYzzK8/zK7/zG7/wtb0TG6/zK7/wlc0TG5/zO7/wla0TG6/wtb0TK6/zK6/zK8/wtazwxZzzK5/zK7/zCv/wpa0DK4/wpZzwta0DK7/zX/2O8AAABBdFJOUwBA3yCgnyC/YEDvIN/ffxCgz4DfEHDPgDBAUO9fr3AwIBAw35BQX49AYO/v74/fz2+wv2+gX6+Qn5CQgI8Qr3BQniUH/AAAAblJREFUWMPt19lygjAUBuCDlgQpFRBxa7XaWu2+73t4/4fqRQCFZiMw4+j43yZ8QhbnHIBtVpvGrTnErDwVUdzmPuHGVHdEDCHkSpFBmEjSVHMcQqqQVBwlyUvm4oeBkcuwgGQlDGIM7hR4p/jDWszBZYiMxMdQ5GQhciBfoWMQQV1HQXKEMyhkpRs74DptOsHlDL/Fi5NIdk+8RD5veEQ3FODQlkiNZCY7Bn28J5ckUJs+HqCFFCAdCLrJP8lvY05EkgyKXymTwNWAIGRcYEsHglZVEIR2RRAgryIIAJ1NvzHGGDslofzdW09od5FJCah/Hi3lUxsa16JMZrrQSdaJ7nShfg561V6jThaqa0P1x85emuf+Zh3IjYXG97V8bmY6UO6K0PwUh05ZTtQpf9e0ockFC/rQuSLX/5jLF73t/6rnsuYH0i8PIVqGqUK0+zH4xaih2EbR2Uf83+gqtnWCopzWdjYq0I+ZokI7cBXaVV/wZWmXFUjfCcUO76ygpCCbI7XuGcnLTX9o8uKnk1qFyk1+3gEqkTzxOoaqTijdEU+FwSqnDXmSrt2ZGqo30jUGFi+GC9usOH8bpUMp3o25tgAAAABJRU5ErkJggg==" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      SKPI
+    </div> <!----></a> <!----></div><!----><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/tracer-study" class="is-flex vsm--link" id="link__51" data-testid="sidemenu-tracer-study" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAALEsAACxLAaU9lqkAAADYUExURUdwTAtb0AhYzwta0AtZ0BBQzwta0AhYzwpazzC3/wxYzwta0AtZzzC//zG6/wtZzwxazwtYzwlc0TG7/wtb0Qpa0DG7/w1Zzwpa0Qta0Apa0DS7/zC7/zC6/wla0TK7/wtazzK8/wpZzwVVzzCv/zC8/zK8/wtazzK5/zC5/zC//zG7/zO7/zK6/wpZ0DC6/zO8/zC8/zK6/zK7/zK6/zO5/zC+/zG8/zG5/zG6/wtVzzK8/zG5/wtZ0TK8/wtb0DK6/zK7/wtZzzO8/zK7/zK9/wta0DK7//m+GNQAAABGdFJOUwDvQO+/EJ8ggCBA35AQ36CAYG+/X9/vUH/Pr0BAMG/vYO9QMBBv3zCAUCDPv5CvYG9fr49gUE/fsKAwkKBfn8+ff3BfgH9WjpzmAAACOElEQVRYw+2X2XqCMBCFIyYgKorViktd2qq1+77vG7z/GxUCpUlIIKHL1wvOnZnhN3MyCQGAQoX+Qlq9VNK171KMXsnFqtWN/BS0Al1CsJOLhTRYclkdbOQwxuWqpmIX6q2Sz5brTep3bcXIYYwLHeSPtgauml3agCoJjlG8fq0+xdI3pI0p21WmF5gS9U2+MZA2psrLqjbLqXYljJki4bxbTGqHSN2ijbFRRrvTdtVu4shjijF8bZF29ePhr7GB9C5ARIUcEFOzXLNBLiijRXjNZohAwhbJbDY8NGVahLcL2GbTmZXBowZAaS3iU6aZzRaBfFXoEokzVtOZg6XCqVsI+rRL6yWPJwmQXm1Sj/RZYyqyIJCwiz5YFEDBjhqvspR+tAvVQOyOIg4WZZAvJ7SrDMmOyQMKDg04GNMdkw/EUQH6DyB8EKE45cDIUF0EevHHbcDf/ULxQMCpOOBHQHT1PwFy5EH36Qtiy3LsrKWdtT1fS1OotyDenmW/Rfdxojh+EsT3JV7qa0GiZ4nCFg5fSICsCa5NFD5L/x9Sd0HmRJS6CKJXUheWsLZTfvAdB9fkrj543bxjXmiIQw3JO1Q4pckoGdlZx6Ft2dvYbUhK5A9DzoP0N4TVwA94z5Tj1mk42jDlv0bMiLR43YkxR4twrKvAAWAUkTxvb3k+HJ4d7a1Hv7sjte8sMybRaihyfNI1j9M2gboOE5PqHuf8qD3cpWYzn4HcMucnu11/KpdPcxMUKvTr+gBYeFLGuO68FAAAAABJRU5ErkJggg==" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Tracer Study
+    </div> <!----></a> <!----></div><div data-v-36dce3ea="" data-v-5446d851="" class="vsm--item"><a data-v-36dce3ea="" href="https://sika.unindra.ac.id/panduan" class="is-flex vsm--link" id="link__52" data-testid="sidemenu-panduan" style="justify-content: left;"><img data-v-36dce3ea="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAA2CAMAAAC7m5rvAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAAITgAACE4AUWWMWAAAACoUExURUdwTDC7/zC3/wta0Atb0Apa0BBQzwta0AtZ0AhYzwta0AxYzwtYzwtb0ApZ0AtazwtZzwtb0Qpa0QxazwhYzzC3/wta0AxZzwpa0AtZzzC6/zG6/wtZ0Apazw1ZzzO7/wVVzzK8/wxazzK5/zC7/wpZ0DC6/wlZzzO5/zK8/zK7/zK8/zC//xBgzwtazzG7/wla0TK7/wpZzwtazzCv/wlbzwta0DK7/6Fmk5gAAAA2dFJOUwBAQO+/3xCfvyDfQGDv32Cgj3+AQCDPkK9wMN/fgFDPMJ+QgHCvYHBQ7+/fEBAwv2+voJAQcCMz6tMAAAGlSURBVEjH7VbbcoIwEIUGSRAVFUTQqvXe+73w/39WiQlmYwjEmc70wfOWJWd2z2bYs5b1H+D+YEK2gWdGGmQM2IA47GYl2vuGpKiVAbSDBiSPsNsodlDTSktRKHQPx7THjgMt8Z2LGrssd7++0ihmd8irULTDiXd6Ubc+/NDpaSTyph9FQYS8qUO5FTwVdpWVcIkYxlkDiV/5Lj0FLzjW19F1mUmcC6GW2HSGycfbBCZc0YYKnVeUPXrI88dnGKNvcdIxK45Sd+38gBsY84t7s/KYHE6xVU+jYjBITq60K82YNrmMZk3zfGqZ00a7zfcFNBWaZFuvR+a0+/qWfMIZQbEoaAspiADtq/jZpVmdU0hTDw4FOiO28MpTwZJeIIEjiCbPBmDgbQraDkxuTB1CHJ0KM7KXSxuM4KNJgBHMZny70v0iZhJjEH1xtH7rYfa5X2VGaHjuzKWJpRozkv12zjeHRC3B57ZJvHNRGhM799vT5pBqt5KVWGkpKgvdunWGS+ySuKsour7Sis2hEqlARGHzFa+sFI1dywReJ3EcvDcj/RV+ARTIglwu9kHzAAAAAElFTkSuQmCC" alt="" class="menu-icon"> <div data-v-36dce3ea="" class="vsm--title">
+      Panduan
+    </div> <!----></a> <!----></div><!----></div> <!----></div></div> <div data-v-549621ba="" data-v-adb1ff92="" id="content"><div data-v-7f52ec19="" data-v-549621ba="" class="panel"><i data-v-7f52ec19="" class=""></i> <h3 data-v-7f52ec19="">Biaya Kuliah</h3></div> <section data-v-549621ba=""><div data-v-549621ba=""><div data-v-549621ba="" class="columns wallet"><div data-v-549621ba="" class="column is-2-mobile is-narrow-desktop"><div data-v-549621ba="" class="bg-img"><img data-v-549621ba="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAASCAMAAABsDg4iAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAABRUExURUdwTBpKmxpKmhhImxlJmxpKnBpKmxpKmRhIlxhIlxhImhpKmxlJmRlJmxtKmhZGmRlJnBpKnBlJmRBAnxtKmhlJmhlJnBlJmhlJnRlJnBpKm4W9IAYAAAAadFJOUwDvr0C/38+AQCBgf3BwYFBQn6AQMK+Q34/fR1qUNQAAAGZJREFUGBltwUkCgyAQRcGHAh3UzPO//0FDVmntVNGynDLzldPDfgaNdDKcpgOdys6ZZHTaqldQsIACAwVlRis15/xMyDuP94YJectFEybklZPd2ksoeqNgaCgwyNo6QqtaSXv++wBOmxoPcGZjTQAAAABJRU5ErkJggg==" alt="wallet"></div></div> <div data-v-549621ba="" class="column"><p data-v-549621ba="" style="font-size: 12px;">Saldo Anda</p> <p data-v-549621ba="" style="font-weight: bold; font-size: 16px;">
+              Rp 0
+            </p></div></div> <div data-v-549621ba="" class="b-tabs"><nav class="tabs is-toggle"><ul><li class=""><a><span class="icon"><i class="mdi mdi-cash-100 mdi-24px"></i></span> <span>Tagihan</span></a></li><li class=""><a><span class="icon"><i class="mdi mdi-history mdi-24px"></i></span> <span>Riwayat Pembayaran</span></a></li><li class="is-active"><a><span class="icon"><i class="mdi mdi-bookshelf mdi-24px"></i></span> <span>Rekap Pembayaran</span></a></li></ul></nav> <section class="tab-content"><div data-v-549621ba="" class="tab-item" style="display: none;"><section data-v-79ee652b="" data-v-549621ba=""><div data-v-79ee652b=""><div data-v-79ee652b="" class="columns is-multiline is-mobile"><div data-v-79ee652b="" class="column is-one-quarter-desktop is-half-mobile"><div data-v-79ee652b="" data-testid="biaya-kuliah-card-total-tunggakan" class="card card-blue-border"><div data-v-79ee652b="" class="card-content"><div data-v-79ee652b="" class="content"><span data-v-79ee652b="" class="title bold">Total Tunggakan</span> <div data-v-79ee652b=""><span data-v-79ee652b="" class="bold nominal">
+                    Rp 0
+                  </span></div></div></div></div></div> <div data-v-79ee652b="" class="column is-one-quarter-desktop is-half-mobile"><div data-v-79ee652b="" data-testid="biaya-kuliah-card-syarat-krs" class="card card-orange-border"><div data-v-79ee652b="" class="card-content"><div data-v-79ee652b="" class="content"><span data-v-79ee652b="" class="title bold">Syarat KRS</span> <div data-v-79ee652b="" class="dropdown dropdown-menu-animation is-bottom-left is-hoverable"><div role="button" aria-haspopup="true" class="dropdown-trigger"><span data-v-79ee652b="" class="icon has-text-warning is-small"><i class="mdi mdi-help-circle"></i></span></div> <!----> <div aria-hidden="true" class="dropdown-menu"><div role="list" class="dropdown-content"> <div data-v-79ee652b="" aria-role="menuitem" custom=""><div data-v-79ee652b="" class="card-header" style="padding-top: 0px;">
+                      Biaya Kuliah
+                    </div> <div data-v-79ee652b="" class="card-content"><div data-v-665397de="" data-v-79ee652b=""><table data-v-665397de=""><tr data-v-665397de=""><th data-v-665397de=""></th> <th data-v-665397de=""></th> <th data-v-665397de="">Syarat KRS</th></tr> </table></div></div></div></div></div></div> <div data-v-79ee652b=""><span data-v-79ee652b="" class="bold nominal">
+                    Rp 0
+                  </span></div></div></div></div></div> <div data-v-79ee652b="" class="column is-one-quarter-desktop is-half-mobile"><div data-v-79ee652b="" data-testid="biaya-kuliah-card-syarat-uts" class="card card-purple-border"><div data-v-79ee652b="" class="card-content"><div data-v-79ee652b="" class="content"><span data-v-79ee652b="" class="title bold">Syarat UTS</span> <div data-v-79ee652b="" class="dropdown dropdown-menu-animation is-bottom-right is-hoverable"><div role="button" aria-haspopup="true" class="dropdown-trigger"><span data-v-79ee652b="" class="icon has-text-warning is-small"><i class="mdi mdi-help-circle"></i></span></div> <!----> <div aria-hidden="true" class="dropdown-menu"><div role="list" class="dropdown-content"> <div data-v-79ee652b="" aria-role="menuitem" custom=""><div data-v-79ee652b="" class="card-header" style="padding-top: 0px;">
+                      Biaya Kuliah
+                    </div> <div data-v-79ee652b="" class="card-content"><div data-v-665397de="" data-v-79ee652b=""><table data-v-665397de=""><tr data-v-665397de=""><th data-v-665397de=""></th> <th data-v-665397de=""></th> <th data-v-665397de="">Syarat UTS</th></tr> </table></div></div></div></div></div></div> <div data-v-79ee652b=""><span data-v-79ee652b="" class="bold nominal">
+                    Rp 0
+                  </span></div></div></div></div></div> <div data-v-79ee652b="" class="column is-one-quarter-desktop is-half-mobile"><div data-v-79ee652b="" data-testid="biaya-kuliah-card-syarat-uas" class="card card-dark-blue-border"><div data-v-79ee652b="" class="card-content"><div data-v-79ee652b="" class="content"><span data-v-79ee652b="" class="title bold">Syarat UAS</span> <div data-v-79ee652b="" class="dropdown dropdown-menu-animation is-bottom-left is-hoverable"><div role="button" aria-haspopup="true" class="dropdown-trigger"><span data-v-79ee652b="" class="icon has-text-warning is-small"><i class="mdi mdi-help-circle"></i></span></div> <!----> <div aria-hidden="true" class="dropdown-menu"><div role="list" class="dropdown-content"> <div data-v-79ee652b="" aria-role="menuitem" custom=""><div data-v-79ee652b="" class="card-header" style="padding-top: 0px;">
+                      Biaya Kuliah
+                    </div> <div data-v-79ee652b="" class="card-content"><div data-v-665397de="" data-v-79ee652b=""><table data-v-665397de=""><tr data-v-665397de=""><th data-v-665397de=""></th> <th data-v-665397de=""></th> <th data-v-665397de="">Syarat UAS</th></tr> </table></div></div></div></div></div></div> <div data-v-79ee652b=""><span data-v-79ee652b="" class="bold nominal">
+                    Rp 0
+                  </span></div></div></div></div></div></div> <!---->  <!----> <div data-v-79ee652b="" id="bottom-space"></div> <!----> <div data-v-79ee652b="" id="modal-konfirmasi"><!----></div></div> <div data-v-79ee652b="" id="modal-password"><!----></div> <div data-v-79ee652b="" style="display: none;"><section data-v-69a31a9c="" data-v-79ee652b=""><div data-v-69a31a9c="" class="container-komponen"><!----></div></section></div></section></div> <div data-v-549621ba="" class="tab-item" style="display: none;"></div> <div data-v-549621ba="" class="tab-item" style=""><section data-v-60d8bfea="" data-v-549621ba=""><!----> <div data-v-60d8bfea=""><div data-v-60d8bfea="" class="columns is-vcenter is-mobile" style="margin-top: 20px; margin-bottom: 10px;"><div data-v-60d8bfea="" class="column"><p data-v-60d8bfea="" class="tag-periode">
+            2026/2027 Ganjil
+          </p></div></div> <div data-v-60d8bfea="" class="card"><div data-v-60d8bfea="" class="b-table s-table"><!----> <!----> <div class="table-wrapper"><table class="table is-striped is-hoverable"><thead><tr><!----> <!----> <th class=""><div class="th-wrap">Kode Komponen <!----></div></th><th class=""><div class="th-wrap">Nama Komponen <!----></div></th><th class=""><div class="th-wrap">Biaya <!----></div></th><th class=""><div class="th-wrap">Denda <!----></div></th><th class=""><div class="th-wrap">Potongan <!----></div></th><th class=""><div class="th-wrap">Bayar <!----></div></th><th class="" style="width: 225px;"><div class="th-wrap">Tunggakan <!----></div></th> <!----></tr> <!----> <!----></thead> <tbody><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              11
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              SPP
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              25
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UTS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              26
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UAS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              28
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Adm. UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              29
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              41
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Lab. FTIK
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              24
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Registrasi
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 200.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 200.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----></tbody> <tfoot><tr class="table-footer"><th data-v-60d8bfea="" colspan="2">Total</th> <th data-v-60d8bfea="">Rp 1.880.000</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 1.880.000</th> <th data-v-60d8bfea=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></th></tr></tfoot></table></div> <!----></div></div></div><div data-v-60d8bfea=""><div data-v-60d8bfea="" class="columns is-vcenter is-mobile" style="margin-top: 20px; margin-bottom: 10px;"><div data-v-60d8bfea="" class="column"><p data-v-60d8bfea="" class="tag-periode">
+            2025/2026 Genap
+          </p></div></div> <div data-v-60d8bfea="" class="card"><div data-v-60d8bfea="" class="b-table s-table"><!----> <!----> <div class="table-wrapper"><table class="table is-striped is-hoverable"><thead><tr><!----> <!----> <th class=""><div class="th-wrap">Kode Komponen <!----></div></th><th class=""><div class="th-wrap">Nama Komponen <!----></div></th><th class=""><div class="th-wrap">Biaya <!----></div></th><th class=""><div class="th-wrap">Denda <!----></div></th><th class=""><div class="th-wrap">Potongan <!----></div></th><th class=""><div class="th-wrap">Bayar <!----></div></th><th class="" style="width: 225px;"><div class="th-wrap">Tunggakan <!----></div></th> <!----></tr> <!----> <!----></thead> <tbody><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              11
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              SPP
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              25
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UTS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              26
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UAS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              28
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Adm. UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              29
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              41
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Lab. FTIK
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              24
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Registrasi
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 200.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 200.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----></tbody> <tfoot><tr class="table-footer"><th data-v-60d8bfea="" colspan="2">Total</th> <th data-v-60d8bfea="">Rp 1.880.000</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 1.880.000</th> <th data-v-60d8bfea=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></th></tr></tfoot></table></div> <!----></div></div></div><div data-v-60d8bfea=""><div data-v-60d8bfea="" class="columns is-vcenter is-mobile" style="margin-top: 20px; margin-bottom: 10px;"><div data-v-60d8bfea="" class="column"><p data-v-60d8bfea="" class="tag-periode">
+            2025/2026 Ganjil
+          </p></div></div> <div data-v-60d8bfea="" class="card"><div data-v-60d8bfea="" class="b-table s-table"><!----> <!----> <div class="table-wrapper"><table class="table is-striped is-hoverable"><thead><tr><!----> <!----> <th class=""><div class="th-wrap">Kode Komponen <!----></div></th><th class=""><div class="th-wrap">Nama Komponen <!----></div></th><th class=""><div class="th-wrap">Biaya <!----></div></th><th class=""><div class="th-wrap">Denda <!----></div></th><th class=""><div class="th-wrap">Potongan <!----></div></th><th class=""><div class="th-wrap">Bayar <!----></div></th><th class="" style="width: 225px;"><div class="th-wrap">Tunggakan <!----></div></th> <!----></tr> <!----> <!----></thead> <tbody><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              10
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Pengembangan
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 2.550.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 2.550.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              11
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              SPP
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 1.320.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              25
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UTS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              26
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UAS
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 60.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              28
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Adm. UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 20.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              29
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              UPM
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 70.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              41
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Lab. FTIK
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 75.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 75.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              46
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Dana Kemahasiswaan
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 50.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 50.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----><tr draggable="false" class=""><!----> <!----> <td data-v-60d8bfea="" data-label="Kode Komponen" class="">
+              48
+            </td> <td data-v-60d8bfea="" data-label="Nama Komponen" class="">
+              Formulir PMB
+              
+            </td> <td data-v-60d8bfea="" data-label="Biaya" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Denda" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Potongan" class="">
+              Rp 0
+            </td> <td data-v-60d8bfea="" data-label="Bayar" class="">
+              Rp 150.000
+            </td> <td data-v-60d8bfea="" data-label="Tunggakan" class=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></td> <!----></tr> <!----> <!----></tbody> <tfoot><tr class="table-footer"><th data-v-60d8bfea="" colspan="2">Total</th> <th data-v-60d8bfea="">Rp 4.355.000</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 0</th> <th data-v-60d8bfea="">Rp 4.355.000</th> <th data-v-60d8bfea=""><span data-v-60d8bfea=""><span data-v-60d8bfea="" class="tag is-success is-rounded"><span class="">Lunas</span> <!----></span></span></th></tr></tfoot></table></div> <!----></div></div></div></section></div></section></div></div></section> <!----></div> <footer data-v-adb1ff92="" id="footer"><div data-v-2d0cc737="" data-v-adb1ff92="" class="footer-content"><p data-v-2d0cc737="" class="mr-8">Copyright © 2022 Civitas.<br>All rights reserved PT. Suteki Karya Nusantara.</p> <!----> <div data-v-2d0cc737="" class="field has-addons"><!----> <a data-v-2d0cc737="" href="https://play.google.com/store/apps/details?id=suteki.co.id&amp;pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1&amp;pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1" title="Unduh di Play Store" target="_blank" class="mr-4"><img data-v-2d0cc737="" alt="Temukan di Google Play" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/google-play-badge_id.27d8265.png" class="store-badge"></a> <a data-v-2d0cc737="" href="https://apps.apple.com/id/app/civitas/id1580888079?l=id" title="Unduh di App Store" target="_blank"><img data-v-2d0cc737="" alt="Temukan di App Store" src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/app-store-badge_id.a2e1b33.png" class="store-badge"></a> <!----></div> <!----></div></footer> <!----> <span data-v-adb1ff92="" id="chat"></span> <!----> <!----></div></div></div><script>window.__NUXT__={config:{gtagId:"G-2JGVLTYM4B",collegeId:void 0,serviceId:"mahasiswa-siakad",portalType:"Mahasiswa",_app:{basePath:"/",assetsPath:"/_nuxt/",cdnURL:null}}}</script>
+  <script src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4fde2d1.js.download"></script><script src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/beb1ab5.js.download"></script><script src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c65b25c.js.download"></script><script src="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4b81edf.js.download"></script><div class="s-loading"><!----></div><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/6402589.css" rel="stylesheet" type="text/css">
+  
+
+<link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/bc77785.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2b25465.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/51e9bbd.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/9ffbbcc.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/ceb6deb.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4856227.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f960b87.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/24d800a.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c948bb3.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/92680bf.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/05e6fc9.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/2bc31d4.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/4213cde.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f8d7c73.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/f4bd978.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/c686dbd.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/307c47b.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/d2f89d0.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/86deead.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/e377228.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/520d6a4.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/3d4b3d4.css" rel="stylesheet" type="text/css"><link href="./Biaya Kuliah _ Sistem Informasi Kemahasiswaan dan Akademik_files/b4c98eb.css" rel="stylesheet" type="text/css"></body><!-- </body></html> --></html>
